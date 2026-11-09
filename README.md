@@ -44,6 +44,19 @@ students organize their classes and assignments.
 - Updated Main.java to allow users to add courses
 - Tested adding multiple courses
 
+
+### Week 3 - Assignment Management
+
+- Created Assignment.java
+- Added assignment name, course code, and due date
+- Added assignment completion status
+- Created an ArrayList to store assignments
+- Connected assignments to existing courses
+- Added the ability to view all assignments
+- Tested adding and viewing multiple assignments
+
+## Current Features
+
 ## Current Features
 
 1. Display the main menu
@@ -51,14 +64,20 @@ students organize their classes and assignments.
 3. Add a new course
 4. Store multiple courses in an ArrayList
 5. Display courses after adding them
+6. Add assignments to existing courses
+7. Enter assignment names and due dates
+8. Store multiple assignments in an ArrayList
+9. Check if a course exists before adding an assignment
+10. View all assignments
+11. Display assignment details, including name, course code, due date, and completion status
+12. Exit the program
 
 ## Features Still in Development
 
-- Add assignments
-- View assignments
-- Mark assignments as completed
+- Mark assignments as completed using the menu
 - Remove assignments
-- Save and load information
+- Save and load information from files
+- Validate assignment due dates
 
 ## How to Run
 

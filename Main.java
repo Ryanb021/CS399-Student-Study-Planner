@@ -10,6 +10,7 @@ public class Main {
 
         // Create ArrayList to store courses
         ArrayList<Course> courses = new ArrayList<>();
+        ArrayList<Assignment> assignments = new ArrayList<>();
 
         // Store user' menu choice
         int choice = 0;
@@ -68,11 +69,70 @@ public class Main {
                     break;
 
                 case 2:
-                    System.out.println("Add Assignment selected.");
+                    // Check if any courses exist
+                    if (courses.isEmpty()) {
+                        System.out.println("Please add a class first.");
+                        break;
+                    }
+
+                    // Show available courses
+                    System.out.println("\nAvalailable Courses: ");
+
+                    for (Course course : courses) {
+                        course.displayCourse();
+                    }
+
+                    // Ask for assignment information
+                    System.out.println("Enter assignment name: ");
+                    String assignmentName = input.nextLine();
+
+                    System.out.println("Enter course code: ");
+                    String assignmentCode = input.nextLine();
+
+                    // Check if the course code exists:
+                    boolean courseFound = false;
+
+                    for (Course course : courses) {
+                        if (course.getCourseCode()
+                            .equalsIgnoreCase(assignmentCode)) {
+                        courseFound = true;
+                        assignmentCode = course.getCourseCode();
+                        break;
+                    }
+
+                }
+                    if (!courseFound) {
+                        System.out.println("Course not found.");
+                        break;
+                    }
+
+                    System.out.print("Enter due date (YYYY-MM-DD): ");
+                    String dueDate = input.nextLine();
+
+                    // Create and store the assignment
+                    Assignment newAssignment = new Assignment(
+                            assignmentName,
+                            assignmentCode,
+                            dueDate
+                    );
+
+                    assignments.add(newAssignment);
+
+                    System.out.println("Assignment added successfully!");
                     break;
 
                 case 3:
-                    System.out.println("View Assignments selected.");
+                    // Display all assignments
+                    if (assignments.isEmpty()) {
+                        System.out.println("No assignments found.");
+                    } else {
+                        System.out.println("\nYour Assignments:");
+
+                        for (Assignment assignment : assignments) {
+                            assignment.displayAssignment();
+                        }
+                    }
+
                     break;
 
                 case 4:

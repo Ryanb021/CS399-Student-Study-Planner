@@ -136,7 +136,65 @@ public class Main {
                     break;
 
                 case 4:
-                    System.out.println("Mark Complete selected.");
+                    // Check if there are assignments
+                    if (assignments.isEmpty()) {
+                        System.out.println("No assignments found.");
+                        break;
+                    }
+
+                    // Display assignments with numbers
+                    System.out.println("\nYour Assignments:");
+
+                    for (int i = 0; i < assignments.size(); i++) {
+
+                        Assignment assignment = assignments.get(i);
+
+                        System.out.println(
+                            (i + 1) + ". " +
+                            assignment.getAssignmentName() +
+                            " - " + assignment.getCourseCode()
+                        );
+                    }
+
+                    // Ask user to select an assignment
+                    System.out.print("Enter assignment number to complete: ");
+
+                    if (!input.hasNext()) {
+                        System.out.println("Please enter a valid number.");
+                        input.nextLine();
+                        break;
+                    }
+
+                    int assignmentNumber = input.nextInt();
+                    input.nextLine();
+
+                    // Check if the number is valid
+                    if (assignmentNumber < 1 || assignmentNumber > assignments.size()) {
+
+                        System.out.println("Invalid assignment number.");
+
+                    } else {
+
+                        // Get the selected assignment
+                        Assignment selectedAssignment =
+                            assignments.get(assignmentNumber - 1);
+
+                        // Check if already completed
+                        if (selectedAssignment.isCompleted()) {
+                            
+                            System.out.println("Assignment is already completed.");
+
+                        } else {
+
+                            // Mark the assignment as completed
+                            selectedAssignment.markCompleted();
+
+                            System.out.println(
+                                "Assignment as completed."
+                            );
+                        }
+                    }
+                    
                     break;
 
                 case 5:

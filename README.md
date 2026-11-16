@@ -55,6 +55,16 @@ students organize their classes and assignments.
 - Added the ability to view all assignments
 - Tested adding and viewing multiple assignments
 
+
+### Week 4 - Assignment Completion
+
+- Added the ability to mark assignments as completed
+- Displayed assignments with numbered options
+- Allowed users to select an assignment
+- Added checks for invalid assignment numbers
+- Prevented already completed assignments from being marked again
+- Tested the assignment completion feature
+
 ## Current Features
 
 ## Current Features
@@ -69,8 +79,11 @@ students organize their classes and assignments.
 8. Store multiple assignments in an ArrayList
 9. Check if a course exists before adding an assignment
 10. View all assignments
-11. Display assignment details, including name, course code, due date, and completion status
-12. Exit the program
+11. Display assignment details and completion status
+12. Mark assignments as completed
+13. Check if an assignment is already completed
+14. Handle invalid assignment numbers
+15. Exit the program
 
 ## Features Still in Development
 

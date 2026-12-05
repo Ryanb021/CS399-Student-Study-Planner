@@ -65,7 +65,15 @@ students organize their classes and assignments.
 - Prevented already completed assignments from being marked again
 - Tested the assignment completion feature
 
-## Current Features
+
+### Week 5 - Remove Assignments
+
+- Added the ability to remove assignments
+- Displayed assignments with numbered options
+- Used the ArrayList remove() method
+- Added checks for invalid input
+- Added checks for empty assignment lists
+- Tested the assignment removal feature
 
 ## Current Features
 
@@ -83,12 +91,12 @@ students organize their classes and assignments.
 12. Mark assignments as completed
 13. Check if an assignment is already completed
 14. Handle invalid assignment numbers
-15. Exit the program
+15. Remove assignments
+16. Check for empty assignment lists
+17. Exit the program
 
 ## Features Still in Development
 
-- Mark assignments as completed using the menu
-- Remove assignments
 - Save and load information from files
 - Validate assignment due dates
 
@@ -105,8 +113,6 @@ students organize their classes and assignments.
 
 ## Future Improvements
 
-- Add classes and assignments
 - Save data to a file
-- Add assignment due dates
 - Add more features if time allows
 

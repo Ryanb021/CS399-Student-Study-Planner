@@ -198,8 +198,51 @@ public class Main {
                     break;
 
                 case 5:
-                    System.out.println("Remove Assignment selected.");
-                    break;
+                    // Check if there are assignments
+                    if (assignments.isEmpty()) {
+                        System.out.println("No assignments found.");
+                        break;
+
+                    }
+                        // Display assignments with numbers
+                        System.out.println("\nYour Assignments:");
+
+                        for (int i = 0; i < assignments.size(); i++) {
+
+                            Assignment assignment = assignments.get(i);
+
+                            System.out.println(
+                                (i + 1) + ". " + assignment.getAssignmentName() + " - " + assignment.getCourseCode()
+                            );
+                        }
+
+                        // Ask which assignment to remove
+                        System.out.print("Enter assignment number to remove: ");
+
+                        // Check if input is a number
+                        if (!input.hasNextInt()) {
+                            System.out.println("Please enter a valid number.");
+                            input.nextLine();
+                            break;
+                        }
+
+                        int removeNumber = input.nextInt();
+                        input.nextLine();
+
+                        // Check if the assignment number is valid
+                        if (removeNumber < 1 || removeNumber > assignments.size()) {
+
+                            System.out.println("Invalid assignment number.");
+                        
+                        } else {
+
+                            // Remove the selected assignment
+                            assignments.remove(removeNumber - 1);
+
+                            System.out.println("Assignment removed successfully!");
+                        }
+
+                        break;
 
                 case 6:
                     System.out.println("Goodbye.");

@@ -75,6 +75,19 @@ students organize their classes and assignments.
 - Added checks for empty assignment lists
 - Tested the assignment removal feature
 
+
+### Week 6 - Save Data to Files
+
+- Created FileManager.java
+- Used Java File I/O
+- Used FileWriter to write information
+- Used try and catch to handle file errors
+- Added the ability to save courses
+- Added the ability to save assignments
+- Saved assignment completion statuses
+- Automatically saved data before exiting
+- Tested the file saving feature
+
 ## Current Features
 
 1. Display the main menu
@@ -93,12 +106,12 @@ students organize their classes and assignments.
 14. Handle invalid assignment numbers
 15. Remove assignments
 16. Check for empty assignment lists
-17. Exit the program
-
-## Features Still in Development
-
-- Save and load information from files
-- Validate assignment due dates
+17. Save courses to a text file
+18. Save assignments to a text file
+19. Save assignment completion statuses
+20. Handle file writing errors
+21. Automatically save data before exiting
+22. Exit the program
 
 ## How to Run
 
@@ -110,9 +123,4 @@ students organize their classes and assignments.
 3. Run the program:
 
    java Main
-
-## Future Improvements
-
-- Save data to a file
-- Add more features if time allows
 

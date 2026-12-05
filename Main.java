@@ -245,11 +245,12 @@ public class Main {
                         break;
 
                 case 6:
-                    System.out.println("Goodbye.");
-                    break;
+                    // Save courses and assignments before exiting
+                    FileManager.saveCourses(courses);
+                    FileManager.saveAssignments(assignments);
 
-                default:
-                    System.out.println("Invalid choice. Try again.");
+                    System.out.println("Goodbye!");
+                    break;
             }
         }
 

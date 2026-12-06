@@ -88,6 +88,17 @@ students organize their classes and assignments.
 - Automatically saved data before exiting
 - Tested the file saving feature
 
+### Week 7 - Load Data from Files
+
+- Used FileReader and BufferedReader
+- Added the ability to load saved courses
+- Added the ability to load saved assignments
+- Used split() to separate saved information
+- Restored assignment completion statuses
+- Checked if saved files exist
+- Automatically loaded data when the program starts
+- Tested saving and loading information
+
 ## Current Features
 
 1. Display the main menu
@@ -111,7 +122,13 @@ students organize their classes and assignments.
 19. Save assignment completion statuses
 20. Handle file writing errors
 21. Automatically save data before exiting
-22. Exit the program
+22. Load saved courses from a text file
+23. Load saved assignments from a text file
+24. Restore assignment completion statuses
+25. Check if saved files exist
+26. Handle file reading errors
+27. Automatically load data when the program starts
+28. Exit the program
 
 ## How to Run
 

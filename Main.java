@@ -12,6 +12,10 @@ public class Main {
         ArrayList<Course> courses = new ArrayList<>();
         ArrayList<Assignment> assignments = new ArrayList<>();
 
+        // Load previously saved information
+        FileManager.loadCourses(courses);
+        FileManager.loadAssignments(assignments);
+
         // Store user' menu choice
         int choice = 0;
 

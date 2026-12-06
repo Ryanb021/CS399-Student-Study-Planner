@@ -1,3 +1,6 @@
+import java.io.File;
+import java.io.FileReader;
+import java.io.BufferedReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -48,4 +51,95 @@ public class FileManager {
             System.out.println("Error saving assignments.");
         }
     }
+
+    
+    // Load courses from a text file
+    public static void loadCourses(ArrayList<Course> courses) {
+
+        File file = new File("courses.txt");
+
+        // Check if the file exists
+        if (!file.exists()) {
+            return;
+        }
+
+        try (BufferedReader reader =
+                new BufferedReader(new FileReader(file))) {
+
+            String line;
+
+            // Read each line from the file
+            while ((line = reader.readLine()) != null) {
+
+                String[] data = line.split(", ", -1);
+
+                // Check if the course has two values
+                if (data.length == 2) {
+
+                    Course course = new Course(
+                        data[0],
+                        data[1]
+                    );
+
+                    courses.add(course);
+                }
+            }
+
+            System.out.println("Courses loaded successfully!");
+
+        } catch (IOException e) {
+
+            System.out.println("Error loading courses.");
+        }
+    }
+
+
+    
+    // Load assignments from a text file
+    public static void loadAssignments(
+            ArrayList<Assignment> assignments) {
+
+        File file = new File("assignments.txt");
+
+        // Check if the file exists
+        if (!file.exists()) {
+            return;
+        }
+
+        try (BufferedReader reader =
+                new BufferedReader(new FileReader(file))) {
+
+            String line;
+
+            // Read each line from the file
+            while ((line = reader.readLine()) != null) {
+
+                String[] data = line.split(", ", -1);
+
+                // Check if the assignment has four values
+                if (data.length == 4) {
+
+                    Assignment assignment = new Assignment(
+                        data[0],
+                        data[1],
+                        data[2]
+                    );
+
+                    // Restore the completion status
+                    if (data[3].equals("true")) {
+                        assignment.markCompleted();
+                    }
+
+                    assignments.add(assignment);
+                }
+            }
+
+            System.out.println("Assignments loaded successfully!");
+
+        } catch (IOException e) {
+
+            System.out.println("Error loading assignments.");
+        }
+    }
+
 }
